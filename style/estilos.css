@@ -1,0 +1,19 @@
+body{
+
+background:#d4c5a1;
+
+}
+
+h1,h2{
+
+color:#333;
+
+}
+.galeria{
+    text-align: center;
+}
+
+.galeria img{
+    width: 250px;
+    margin: 10px;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Carrito de compras">
+    <meta name="keywords" content="HTML,CSS,JavaScript, Tienda de Ropa Urbana">
+    <meta name="author" content="Ximena de la luz cortez aguirre">
+
+    <title>Carrito</title>
+
+    <link rel="stylesheet" href="style/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style/estilos.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">UrbanStyle</a>
+
+            <!-- 🔥 CORREGIDO catalogo -->
+            <a class="text-white" href="catalago.html">Catalogo</a>
+            <a class="text-white" href="carrito.html">Carrito</a>
+            <a class="text-white" href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <div class="container">
+
+        <h2 class="mt-4">Carrito de compras</h2>
+
+        <!-- Lista de productos -->
+        <ul id="lista" class="list-unstyled"></ul>
+
+        <!-- Total -->
+        <p id="total" class="fw-bold"></p>
+
+        <!-- Botón checkout -->
+        <a href="checkout.html" class="btn btn-success">
+            Checkout
+        </a>
+
+    </div>
+
+<script src="js/carrito.js"></script>
+   
+
+    <!-- SCRIPT PRINCIPAL -->
+<script>
+let lista = document.getElementById("lista");
+let total = 0;
+
+lista.innerHTML = "";
+
+for(let i = 0; i < carrito.length; i++){
+
+    let producto = carrito[i];
+
+    if(producto){
+        lista.innerHTML += `
+            <li class="mb-3">
+                <strong>${producto.nombre}</strong> - $${producto.precio}
+                <br>
+                <img src="${producto.imagen}" width="80">
+            </li>
+        `;
+
+        total += producto.precio;
+    }
+}
+
+document.getElementById("total").innerHTML = "Total: $" + total;
+</script>
+
+</body>
+</html>

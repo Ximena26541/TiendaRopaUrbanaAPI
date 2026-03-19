@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practica 6 - Generar Horóscopo Chino">
+    <meta name="keywords" content="HTML,CSS,JavaScript, Tienda de Ropa Urbana">
+    <meta name="author" content="Ximena de la luz cortez aguirre">
+<title>Catalogo</title>
+
+<link rel="stylesheet" href="style/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="style/estilos.css">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">UrbanStyle</a>
+
+<a class="text-white" href="catalago.html">Catalogo</a>
+<a class="text-white" href="carrito.html">Carrito</a>
+<a class="text-white" href="contacto.html">Contacto</a>
+
+</div>
+
+</nav>
+
+<div class="container">
+
+<h2 class="mt-4">Catalogo de productos</h2>
+
+<label for="categoria">Categoría</label>
+<select id="categoria" class="form-control mb-3">
+    <option value="todos">Todos</option>
+    <option value="men">Ropa Hombre</option>
+    <option value="women">Ropa Mujer</option>
+</select>
+
+<button onclick="filtrar()" class="btn btn-primary mb-3">
+Filtrar
+</button>
+
+<div id="productos" class="row"></div>
+
+</div>
+
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+
+</body>
+</html>
